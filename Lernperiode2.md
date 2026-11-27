@@ -248,6 +248,8 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
+Ich habe 2 von 3 Zielen erreicht 
+
 
 
 
