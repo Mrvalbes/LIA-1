@@ -215,6 +215,43 @@ Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 Ich konnte zwei Aufgaben lösen aber heute war ich sehr erschöpft und konnte mich nicht so konzentrieren wie ich es sollte. Ich war schnell abgelenkt und hatte keine Energie und Motivation um konstant zu arbeiten. Ich werde nächstes mal versuchen konzentrierter zu sein und fleissiger und effizienter zu arbeiten.
 
+### Planung 27.11.2026
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [X] Projekt Spiel noch feinschliff machen
+- [X] Ganz das Spiel abschliessen
+- [ ] Anfangen mit der Präsentation vom Projekt 
+  
+### Noten
+<!--
+Wo stehen Sie mit Ihren Noten? In welchen Modulen waren Sie besonders stark;
+in welchen sind die ungenügend? Welche davon sind besonders wichtig?
+-->
+
+5.4
+4
+
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+
+
+
+
+
 
 
 
