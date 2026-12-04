@@ -261,9 +261,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Aufgabe 1735
-- [ ] Aufgabe 1742
-- [ ] Aufgabe 1732
+- [X] Aufgabe 1735
+- [X] Aufgabe 1742
+- [X] Aufgabe 1732
   
 ### Noten
 <!--
@@ -283,7 +283,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-Ich habe 2 von 3 Zielen erreicht 
+Ich habe meine Aufgaben erledigt und mein Ziel erreicht. Es lief gut doch am Anfang hab ich es nicht verstanden und habe es mir mit KI erklären lassen. 
 
 
 
