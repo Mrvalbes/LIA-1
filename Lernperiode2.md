@@ -248,6 +248,41 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
+Ich habe 2 von 3 Zielen erreicht. Ich habe erwartet dass es ein wenig schneller gehen würde dass Spiel abzuschliessen und habe gedacht ich könnte schon mit der Powerpoint anfangen. Es hatte noch ein paar Probleme mit dem Spiel die wir fixen mussten und das hat viel Zeit gekostet. 
+
+### Planung 4.12.2026
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [ ] Aufgabe 1735
+- [ ] Aufgabe 1742
+- [ ] Aufgabe 1732
+  
+### Noten
+<!--
+Wo stehen Sie mit Ihren Noten? In welchen Modulen waren Sie besonders stark;
+in welchen sind die ungenügend? Welche davon sind besonders wichtig?
+-->
+
+5.4
+4
+
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+
 Ich habe 2 von 3 Zielen erreicht 
 
 
